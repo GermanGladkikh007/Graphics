@@ -1,4 +1,4 @@
-package ru.vsu.cg.gladkikh.rasterizationfxapp;
+package ru.vsu.cg.gladkikh.graphics;
 
 import java.util.Locale;
 
