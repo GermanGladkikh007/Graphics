@@ -1,4 +1,4 @@
-package ru.vsu.cg.gladkikh.rasterization;
+package ru.vsu.cg.gladkikh.graphics.rasterization;
 
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.PixelWriter;
