@@ -1,4 +1,4 @@
-package ru.vsu.cg.gladkikh.rasterizationfxapp;
+package ru.vsu.cg.gladkikh.graphics;
 
 import javafx.fxml.FXML;
 import javafx.scene.canvas.Canvas;
