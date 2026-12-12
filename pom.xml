@@ -60,7 +60,7 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>ru.vsu.cg.gladkikh.rasterizationfxapp/ru.vsu.cg.gladkikh.rasterizationfxapp.FunctionPlotterApplication</mainClass>
+                            <mainClass>ru.vsu.cg.gladkikh.graphics/ru.vsu.cg.gladkikh.graphics.FunctionPlotterApplication</mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
                             <jlinkImageName>app</jlinkImageName>
